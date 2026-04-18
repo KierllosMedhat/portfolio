@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin, ChevronDown } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, ChevronDown, Download } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 
 export default function Hero() {
@@ -37,7 +37,7 @@ export default function Hero() {
                 {t.hero.firstName}
               </span>
             </h1>
-            <h2 className={`text-2xl sm:text-3xl font-bold text-slate-300 mb-4 ${isRTL ? 'font-sans' : ''}`}>
+            <h2 className={`text-2xl sm:text-3xl font-bold mb-4 bg-gradient-to-r from-slate-200 to-slate-400 bg-clip-text text-transparent ${isRTL ? 'font-sans' : ''}`}>
               {t.hero.lastName}
             </h2>
 
@@ -60,6 +60,14 @@ export default function Hero() {
                 className="px-8 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-bold rounded-xl hover:from-blue-400 hover:to-cyan-400 transition-all duration-200 shadow-xl shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5"
               >
                 {t.hero.viewWork}
+              </a>
+              <a
+                href="/Kyrillos_Medhat_CV.pdf"
+                download="Kyrillos_Medhat_CV.pdf"
+                className="px-8 py-3 border-2 border-cyan-600/50 text-cyan-400 font-bold rounded-xl hover:border-cyan-400 hover:bg-cyan-500/10 transition-all duration-200 hover:-translate-y-0.5 flex items-center gap-2"
+              >
+                <Download className="w-4 h-4" />
+                {t.hero.downloadCV}
               </a>
               <a
                 href="mailto:kierllosmedhat@outlook.com"

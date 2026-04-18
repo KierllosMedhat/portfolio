@@ -11,6 +11,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 0,
+    name: "Samaritan",
+    description: "Backend API for managing charity operations and communications. Implements ASP.NET Core Web API with entity models, controllers, and endpoints to manage structured data. Secured with role-based logic (Admin / Subleader / Dialler roles).",
+    language: "C# / ASP.NET Core",
+    githubUrl: "https://github.com/kierllosmedhat/Samaritan",
+    tags: ["ASP.NET Core", "C#", "SQL Server", "EF Core", "Role-Based Auth"],
+    color: "green",
+  },
+  {
     id: 1,
     name: "E-Commerce Application",
     description: "A fully-featured e-commerce platform developed with Angular, TypeScript & Tailwind CSS. Includes product listings, cart management, and checkout flow.",

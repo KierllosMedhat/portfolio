@@ -22,6 +22,9 @@ export const skills: Skill[] = [
   { name: "REST APIs", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg", color: "#009688", category: "Backend" },
   { name: "Bootstrap", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg", color: "#7952B3", category: "Frontend" },
   { name: "Visual Studio", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg", color: "#5C2D91", category: "Tools" },
+  { name: "Linux CLI", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg", color: "#FCC624", category: "Tools" },
+  { name: "JWT Auth", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg", color: "#512BD4", category: "Backend" },
+  { name: "LINQ", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg", color: "#239120", category: "Backend" },
 ];
 
 export const categories = ["All", "Backend", "Frontend", "Database", "Tools"];

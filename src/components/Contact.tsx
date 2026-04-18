@@ -1,8 +1,9 @@
-import { Mail, Linkedin, Github, MapPin, Send } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Send, Phone } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 
 const contactLinks = [
   { icon: Mail, label: 'Email', value: 'kierllosmedhat@outlook.com', href: 'mailto:kierllosmedhat@outlook.com', bg: 'bg-blue-500/10', border: 'border-blue-500/20 hover:border-blue-400/50', iconColor: 'text-blue-400', hoverBg: 'hover:bg-blue-500/15' },
+  { icon: Phone, label: 'Phone', value: '+20 128 999 2383', href: 'tel:+201289992383', bg: 'bg-green-500/10', border: 'border-green-500/20 hover:border-green-400/50', iconColor: 'text-green-400', hoverBg: 'hover:bg-green-500/15' },
   { icon: Linkedin, label: 'LinkedIn', value: 'kierllos-medhat', href: 'https://www.linkedin.com/in/kierllos-medhat/', bg: 'bg-cyan-500/10', border: 'border-cyan-500/20 hover:border-cyan-400/50', iconColor: 'text-cyan-400', hoverBg: 'hover:bg-cyan-500/15' },
   { icon: Github, label: 'GitHub', value: 'KierllosMedhat', href: 'https://github.com/KierllosMedhat', bg: 'bg-slate-500/10', border: 'border-slate-500/20 hover:border-slate-400/50', iconColor: 'text-slate-300', hoverBg: 'hover:bg-slate-500/15' },
 ];
@@ -49,7 +50,9 @@ export default function Contact() {
                     <link.icon className={`w-5 h-5 ${link.iconColor}`} />
                   </div>
                   <div>
-                    <p className="text-slate-500 text-xs font-medium">{link.label}</p>
+                    <p className="text-slate-500 text-xs font-medium">
+                      {link.label === 'Phone' ? t.contact.phoneLabel : link.label}
+                    </p>
                     <p className="text-white font-semibold text-sm group-hover:text-white/80 transition-colors">{link.value}</p>
                   </div>
                 </a>

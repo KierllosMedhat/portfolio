@@ -28,6 +28,7 @@ export default function Navbar() {
     { label: t.nav.home, href: '#home' },
     { label: t.nav.about, href: '#about' },
     { label: t.nav.skills, href: '#skills' },
+    { label: t.nav.experience, href: '#experience' },
     { label: t.nav.projects, href: '#projects' },
     { label: t.nav.contact, href: '#contact' },
   ];
@@ -47,7 +48,7 @@ export default function Navbar() {
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center group-hover:scale-110 transition-transform">
               <Code2 className="w-4 h-4 text-white" />
             </div>
-            <span className="text-white font-bold text-lg tracking-tight">KM</span>
+            <span className="text-white font-bold text-lg tracking-tight">Kyrillos Medhat</span>
           </button>
 
           <div className="hidden md:flex items-center gap-1">
