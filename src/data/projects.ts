@@ -33,6 +33,67 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 8,
+    name: "Full-Stack .NET & Angular Curriculum",
+    nameAr: "منهج تطوير الويب المتكامل (.NET و Angular)",
+    description:
+      "Comprehensive 54-lecture (144-hour) Full-Stack Web Development curriculum engineered for Angular & ASP.NET Core — covering frontend fundamentals, MSSQL, C#, CQRS, MediatR, and DevOps.",
+    descriptionAr:
+      "منهج شامل من 54 محاضرة (144 ساعة) لتطوير الويب المتكامل بـ Angular وASP.NET Core، يغطي الواجهات، قواعد البيانات MSSQL، C#، Clean Architecture وDevOps.",
+    language: "C# / Angular / T-SQL",
+    category: "C# / .NET",
+    githubUrl: "https://github.com/KierllosMedhat/course-data",
+    liveUrl: "https://full-stack-course-seven.vercel.app/",
+    tags: ["ASP.NET Core", "Angular", "SQL Server", "Docker"],
+    color: "purple",
+  },
+  {
+    id: 3,
+    name: "FakeBook",
+    nameAr: "FakeBook — منصة تواصل اجتماعي",
+    description:
+      "A full-featured social media platform built with Angular, TypeScript & Tailwind CSS. Features user authentication, profiles, posts, comments, and dynamic interactions.",
+    descriptionAr:
+      "منصة تواصل اجتماعي مطوّرة باستخدام Angular وTypeScript وTailwind CSS، تتضمن حسابات المستخدمين، المنشورات، والتفاعلات الديناميكية.",
+    language: "Angular / TypeScript",
+    category: "Angular",
+    githubUrl: "https://github.com/KierllosMedhat/fake-book",
+    liveUrl: "https://fake-book.vercel.app",
+    tags: ["Angular", "TypeScript", "Tailwind CSS", "REST API"],
+    color: "blue",
+    featured: true,
+  },
+  {
+    id: 5,
+    name: "Python 101",
+    nameAr: "Python 101 — تعليم بايثون للنشء",
+    description:
+      "Interactive Angular learning interface for kids & teens with lesson routes and JSON-based exercises, integrating Ace Editor and Pyodide to execute Python code directly in the browser and display live output.",
+    descriptionAr:
+      "منصة تعليمية تفاعلية مبنية بـ Angular لتعليم أساسيات Python مع مسارات دروس وتمارين JSON، ودمج محرر Ace وPyodide لتشغيل كود Python مباشرة في المتصفح وعرض النتائج.",
+    language: "Angular / TypeScript",
+    category: "Angular",
+    githubUrl: "https://github.com/KierllosMedhat/python101",
+    liveUrl: "https://python101-nu.vercel.app",
+    tags: ["Angular", "TypeScript", "Pyodide", "Ace Editor"],
+    color: "yellow",
+  },
+  {
+    id: 9,
+    name: "Imago Dei 2026",
+    nameAr: "Imago Dei 2026 — موقع تفاعلي للذكريات",
+    description:
+      "Arabic-first RTL interactive memory collection and event website featuring refined typography, curated photo galleries, and responsive animations.",
+    descriptionAr:
+      "موقع عربي تفاعلي لجمع الذكريات وتوثيق فعالية حفلة الوعد الكشفية 2026 بتصميم عربي متجاوب ومعرض صور أنيق.",
+    language: "HTML / CSS / JS",
+    category: "Web",
+    githubUrl: "https://github.com/KierllosMedhat/imago-di-2026",
+    liveUrl: "https://imago-di-2026.vercel.app",
+    tags: ["HTML5", "CSS3", "JavaScript", "Arabic RTL"],
+    color: "green",
+  },
+  {
     id: 1,
     name: "MediSecure",
     nameAr: "MediSecure — نظام السجلات الطبية الآمن",
@@ -63,22 +124,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: 3,
-    name: "FakeBook",
-    nameAr: "FakeBook — منصة تواصل اجتماعي",
-    description:
-      "A full-featured social media platform built with Angular, TypeScript & Tailwind CSS. Features user authentication, profiles, posts, comments, and dynamic interactions.",
-    descriptionAr:
-      "منصة تواصل اجتماعي مطوّرة باستخدام Angular وTypeScript وTailwind CSS، تتضمن حسابات المستخدمين، المنشورات، والتفاعلات الديناميكية.",
-    language: "Angular / TypeScript",
-    category: "Angular",
-    githubUrl: "https://github.com/KierllosMedhat/fake-book",
-    liveUrl: "https://fake-book.vercel.app",
-    tags: ["Angular", "TypeScript", "Tailwind CSS", "REST API"],
-    color: "blue",
-    featured: true,
-  },
-  {
     id: 4,
     name: "Blood Donation Platform",
     nameAr: "منصة إدارة التبرع بالدم",
@@ -92,21 +137,6 @@ export const projects: Project[] = [
     tags: ["ASP.NET MVC", "C#", "EF Core", "SQL Server"],
     color: "red",
     featured: true,
-  },
-  {
-    id: 5,
-    name: "Python 101",
-    nameAr: "Python 101 — تعليم بايثون للنشء",
-    description:
-      "Interactive Angular learning interface for kids & teens with lesson routes and JSON-based exercises, integrating Ace Editor and Pyodide to execute Python code directly in the browser and display live output.",
-    descriptionAr:
-      "منصة تعليمية تفاعلية مبنية بـ Angular لتعليم أساسيات Python مع مسارات دروس وتمارين JSON، ودمج محرر Ace وPyodide لتشغيل كود Python مباشرة في المتصفح وعرض النتائج.",
-    language: "Angular / TypeScript",
-    category: "Angular",
-    githubUrl: "https://github.com/KierllosMedhat/python101",
-    liveUrl: "https://python101-nu.vercel.app",
-    tags: ["Angular", "TypeScript", "Pyodide", "Ace Editor"],
-    color: "yellow",
   },
   {
     id: 6,
@@ -135,35 +165,6 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/KierllosMedhat/Order-Management-System",
     tags: ["ASP.NET Core", "C#", "SQL Server", "Clean Architecture"],
     color: "yellow",
-  },
-  {
-    id: 8,
-    name: "Full-Stack .NET & Angular Curriculum",
-    nameAr: "منهج تطوير الويب المتكامل (.NET و Angular)",
-    description:
-      "Comprehensive 54-lecture (144-hour) Full-Stack Web Development curriculum engineered for Angular & ASP.NET Core — covering frontend fundamentals, MSSQL, C#, CQRS, MediatR, and DevOps.",
-    descriptionAr:
-      "منهج شامل من 54 محاضرة (144 ساعة) لتطوير الويب المتكامل بـ Angular وASP.NET Core، يغطي الواجهات، قواعد البيانات MSSQL، C#، Clean Architecture وDevOps.",
-    language: "C# / Angular / T-SQL",
-    category: "C# / .NET",
-    githubUrl: "https://github.com/KierllosMedhat/course-data",
-    tags: ["ASP.NET Core", "Angular", "SQL Server", "Docker"],
-    color: "purple",
-  },
-  {
-    id: 9,
-    name: "Imago Dei 2026",
-    nameAr: "Imago Dei 2026 — موقع تفاعلي للذكريات",
-    description:
-      "Arabic-first RTL interactive memory collection and event website featuring refined typography, curated photo galleries, and responsive animations.",
-    descriptionAr:
-      "موقع عربي تفاعلي لجمع الذكريات وتوثيق فعالية حفلة الوعد الكشفية 2026 بتصميم عربي متجاوب ومعرض صور أنيق.",
-    language: "HTML / CSS / JS",
-    category: "Web",
-    githubUrl: "https://github.com/KierllosMedhat/imago-di-2026",
-    liveUrl: "https://imago-di-2026.vercel.app",
-    tags: ["HTML5", "CSS3", "JavaScript", "Arabic RTL"],
-    color: "green",
   },
   {
     id: 10,
@@ -237,8 +238,9 @@ export const projects: Project[] = [
   },
 ];
 
-export const projectCategories: ('All' | ProjectCategory)[] = [
+export const projectCategories: ('All' | 'Live Demos' | ProjectCategory)[] = [
   'All',
+  'Live Demos',
   'Python / Full-Stack',
   'C# / .NET',
   'Angular',

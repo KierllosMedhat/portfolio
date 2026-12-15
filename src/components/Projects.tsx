@@ -47,6 +47,7 @@ export default function Projects() {
 
   const filterColors: Record<string, string> = {
     All: 'bg-blue-500 text-white border-blue-500',
+    'Live Demos': 'bg-emerald-500 text-slate-950 border-emerald-500',
     'Python / Full-Stack': 'bg-cyan-500 text-slate-950 border-cyan-500',
     'C# / .NET': 'bg-green-500 text-white border-green-500',
     Angular: 'bg-red-500 text-white border-red-500',
@@ -56,6 +57,7 @@ export default function Projects() {
 
   const inactiveFilterColors: Record<string, string> = {
     All: 'text-blue-400 border-blue-500/30 hover:bg-blue-500/10',
+    'Live Demos': 'text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/10',
     'Python / Full-Stack': 'text-cyan-400 border-cyan-500/30 hover:bg-cyan-500/10',
     'C# / .NET': 'text-green-400 border-green-500/30 hover:bg-green-500/10',
     Angular: 'text-red-400 border-red-500/30 hover:bg-red-500/10',
@@ -63,10 +65,15 @@ export default function Projects() {
     Web: 'text-purple-400 border-purple-500/30 hover:bg-purple-500/10',
   };
 
-  const filteredProjects =
+  const filteredProjects = (
     filter === 'All'
       ? projects
-      : projects.filter((p) => p.category === filter);
+      : filter === 'Live Demos'
+        ? projects.filter((p) => Boolean(p.liveUrl))
+        : projects.filter((p) => p.category === filter)
+  )
+    .slice()
+    .sort((a, b) => Number(Boolean(b.liveUrl)) - Number(Boolean(a.liveUrl)));
 
   return (
     <section id="projects" className="py-24 bg-slate-900">
@@ -105,19 +112,33 @@ export default function Projects() {
             const colors = colorMap[project.color] || colorMap.blue;
             const title = language === 'ar' ? project.nameAr : project.name;
             const description = language === 'ar' ? project.descriptionAr : project.description;
+            const hasLiveDemo = Boolean(project.liveUrl);
 
             return (
               <div
                 key={project.id}
-                className={`group relative flex flex-col rounded-2xl bg-gradient-to-b ${colors.bg} bg-slate-800/50 border ${colors.border} overflow-hidden hover:-translate-y-2 transition-all duration-300`}
+                className={`group relative flex flex-col rounded-2xl bg-gradient-to-b ${colors.bg} bg-slate-800/50 border ${
+                  hasLiveDemo
+                    ? 'border-emerald-400/50 hover:border-emerald-300/80 ring-1 ring-emerald-500/20 shadow-lg shadow-emerald-500/10'
+                    : colors.border
+                } overflow-hidden hover:-translate-y-2 transition-all duration-300`}
               >
+                {hasLiveDemo && (
+                  <div className="h-1 w-full bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500" />
+                )}
+
                 <div className="p-6 flex-1 flex flex-col">
-                  <div className="flex items-start justify-between mb-4">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-slate-900/80 border border-slate-700 flex items-center justify-center">
+                  <div className="flex items-start justify-between gap-2 mb-4">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <div className="w-10 h-10 rounded-xl bg-slate-900/80 border border-slate-700 flex items-center justify-center flex-shrink-0">
                         <Code className={`w-5 h-5 ${colors.text}`} />
                       </div>
-                      <div className={`w-2 h-2 rounded-full ${colors.dot}`} />
+                      {hasLiveDemo && (
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                          {t.projects.liveBadge}
+                        </span>
+                      )}
                       {project.featured && (
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-semibold">
                           <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
@@ -125,13 +146,13 @@ export default function Projects() {
                         </span>
                       )}
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 flex-shrink-0">
                       {project.liveUrl && (
                         <a
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="w-8 h-8 rounded-lg bg-slate-900/80 border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-slate-500 transition-colors"
+                          className="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-400/40 flex items-center justify-center text-emerald-300 hover:text-white hover:bg-emerald-500/30 transition-colors"
                           title="Live Demo"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />
@@ -180,8 +201,9 @@ export default function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`block w-full py-2 rounded-xl text-center text-sm font-semibold border ${colors.badge} hover:opacity-80 transition-opacity`}
+                      className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl text-center text-sm font-bold bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 border border-emerald-400/40 text-emerald-200 hover:from-emerald-500/30 hover:to-cyan-500/30 hover:text-white transition-all duration-200"
                     >
+                      <ExternalLink className="w-4 h-4" />
                       {t.projects.liveDemoBtn}
                     </a>
                   </div>
