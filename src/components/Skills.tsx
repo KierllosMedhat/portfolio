@@ -71,7 +71,7 @@ export default function Skills() {
                   <img
                     src={skill.icon}
                     alt={skill.name}
-                    className="w-full h-full object-contain"
+                    className={`w-full h-full object-contain ${skill.invert ? 'brightness-0 invert' : ''}`}
                     onError={(e) => {
                       (e.target as HTMLImageElement).style.display = 'none';
                     }}
