@@ -49,12 +49,16 @@ export default function Experience() {
 
         {activeTab === 'experience' && (
           <div className="max-w-3xl mx-auto space-y-6">
-            {t.experience.jobs.map((job, idx) => (
+            {t.experience.jobs.map((job, idx) => {
+              const isCurrent = job.period.includes('Present') || job.period.includes('الحاضر');
+              return (
               <div
                 key={idx}
                 className="relative p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-purple-500/40 transition-all duration-300 group"
               >
-                <div className="absolute top-6 right-6 w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+                {isCurrent && (
+                  <div className="absolute top-6 end-6 w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+                )}
 
                 <div className="flex flex-wrap items-start gap-4 mb-4">
                   <div className="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center flex-shrink-0">
@@ -84,7 +88,8 @@ export default function Experience() {
                   ))}
                 </ul>
               </div>
-            ))}
+              );
+            })}
           </div>
         )}
 
@@ -95,10 +100,10 @@ export default function Experience() {
 
               <div className="space-y-8 ps-16">
                 {t.experience.education.map((edu, idx) => {
-                  const dotColors = ['bg-blue-400', 'bg-cyan-400', 'bg-teal-400'];
-                  const borderColors = ['border-blue-500/30', 'border-cyan-500/30', 'border-teal-500/30'];
-                  const bgColors = ['bg-blue-500/10', 'bg-cyan-500/10', 'bg-teal-500/10'];
-                  const iconColors = ['text-blue-400', 'text-cyan-400', 'text-teal-400'];
+                  const dotColors = ['bg-blue-400', 'bg-cyan-400', 'bg-teal-400', 'bg-emerald-400'];
+                  const borderColors = ['border-blue-500/30', 'border-cyan-500/30', 'border-teal-500/30', 'border-emerald-500/30'];
+                  const bgColors = ['bg-blue-500/10', 'bg-cyan-500/10', 'bg-teal-500/10', 'bg-emerald-500/10'];
+                  const iconColors = ['text-blue-400', 'text-cyan-400', 'text-teal-400', 'text-emerald-400'];
 
                   return (
                     <div key={idx} className="relative">

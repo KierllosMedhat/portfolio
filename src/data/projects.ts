@@ -21,9 +21,9 @@ export const projects: Project[] = [
     name: "Marsa — Clinic Management Platform",
     nameAr: "مرساة — منصة إدارة العيادة النفسية",
     description:
-      "A secure, Arabic-first psychiatric clinic management platform combining a FastAPI + PostgreSQL + Redis backend, a Next.js receptionist PWA & public web portal, and a Flutter doctor tablet/mobile app.",
+      "A secure, Arabic-first psychiatric clinic management platform with patient & session workflows, staff access controls, Flutter tablet handwritten clinical notes, Next.js web portal, and a FastAPI + PostgreSQL + Redis backend.",
     descriptionAr:
-      "منصة آمنة باللغة العربية لإدارة عيادة نفسية، تجمع بين خادم FastAPI وPostgreSQL وRedis، وبوابة ويب وPWA للاستقبال بـ Next.js، وتطبيق Flutter للأطباء.",
+      "منصة آمنة باللغة العربية لإدارة عيادة نفسية تتضمن سير عمل المرضى والجلسات، صلاحيات الطاقم، تدوين الملاحظات السريرية بخط اليد عبر تطبيق Flutter للتابلت، بوابة Next.js، وخادم FastAPI وPostgreSQL وRedis.",
     language: "Python / Next.js / Flutter",
     category: "Python / Full-Stack",
     githubUrl: "https://github.com/KierllosMedhat/Marsa",
@@ -37,13 +37,13 @@ export const projects: Project[] = [
     name: "MediSecure",
     nameAr: "MediSecure — نظام السجلات الطبية الآمن",
     description:
-      "PDPL-compliant, patient-first health records management platform built with React (Vite) and Django REST API + PostgreSQL. Includes role-based access, consent controls, staff & appointment management, notifications, and audit logs.",
+      "PDPL-compliant healthcare platform built with React 19, Django REST Framework, and PostgreSQL. Built staff-management, appointment availability & conflict validation, notifications, audit-log modules, and shared UI layouts.",
     descriptionAr:
-      "منصة متكاملة وآمنة لإدارة السجلات الطبية متوافقة مع PDPL باستخدام React وDjango REST API وPostgreSQL، مع صلاحيات متعددة الأدوار، إدارة الموظفين والمواعيد، الإشعارات، وسجل التدقيق.",
+      "منصة رعاية صحية آمنة متوافقة مع PDPL باستخدام React 19 وDjango REST Framework وPostgreSQL. طوّرت وحدات إدارة الموظفين، التحقق من توافر وتعارض المواعيد، الإشعارات، سجل التدقيق، والمكونات المشتركة.",
     language: "Python / React / Django",
     category: "Python / Full-Stack",
     githubUrl: "https://github.com/KierllosMedhat/MediSecure",
-    tags: ["Django REST", "React", "PostgreSQL", "JWT Auth", "Python"],
+    tags: ["Django REST", "React 19", "PostgreSQL", "JWT Auth", "Python"],
     color: "green",
     featured: true,
   },
@@ -83,13 +83,13 @@ export const projects: Project[] = [
     name: "Blood Donation Platform",
     nameAr: "منصة إدارة التبرع بالدم",
     description:
-      "Blood Donation Management Platform for hospitals, donors & patients. Built with ASP.NET MVC, Entity Framework, and SQL Server to manage donations, requests, and secure workflows.",
+      "Blood Donation Management Platform built with ASP.NET Core MVC, EF Core, and SQL Server. Features donor, patient, and hospital models, blood-type & location searches, donation-request workflows, and administrative views.",
     descriptionAr:
-      "منصة لإدارة التبرع بالدم للمستشفيات والمتبرعين والمرضى، مبنية بـ ASP.NET MVC وEntity Framework وSQL Server لإدارة الطلبات والتبرعات بشكل آمن.",
+      "منصة إدارة التبرع بالدم مبنية بـ ASP.NET Core MVC وEF Core وSQL Server، تتضمن نماذج المتبرعين والمرضى والمستشفيات، البحث بفصيلة الدم والموقع، طلبات التبرع، ولوحات الإدارة.",
     language: "C# / ASP.NET MVC",
     category: "C# / .NET",
     githubUrl: "https://github.com/KierllosMedhat/Blood-Donation-Website",
-    tags: ["ASP.NET MVC", "C#", "SQL Server", "Entity Framework"],
+    tags: ["ASP.NET MVC", "C#", "EF Core", "SQL Server"],
     color: "red",
     featured: true,
   },
@@ -98,14 +98,14 @@ export const projects: Project[] = [
     name: "Python 101",
     nameAr: "Python 101 — تعليم بايثون للنشء",
     description:
-      "Interactive educational platform introducing Python fundamentals for kids and teens, built with Angular 18, TypeScript, Tailwind CSS, and smooth GSAP animations.",
+      "Interactive Angular learning interface for kids & teens with lesson routes and JSON-based exercises, integrating Ace Editor and Pyodide to execute Python code directly in the browser and display live output.",
     descriptionAr:
-      "منصة تعليمية تفاعلية لتعليم أساسيات لغة Python للأطفال واليافعين، مبنية بـ Angular 18 وTypeScript وTailwind CSS مع حركات GSAP سلسة.",
+      "منصة تعليمية تفاعلية مبنية بـ Angular لتعليم أساسيات Python مع مسارات دروس وتمارين JSON، ودمج محرر Ace وPyodide لتشغيل كود Python مباشرة في المتصفح وعرض النتائج.",
     language: "Angular / TypeScript",
     category: "Angular",
     githubUrl: "https://github.com/KierllosMedhat/python101",
     liveUrl: "https://python101-nu.vercel.app",
-    tags: ["Angular", "TypeScript", "Tailwind CSS", "GSAP"],
+    tags: ["Angular", "TypeScript", "Pyodide", "Ace Editor"],
     color: "yellow",
   },
   {
